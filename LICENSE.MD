@@ -1,6 +1,6 @@
 ***
 
-# Rust Crash Fix Full Version — Windows Install Notes
+# Rust Crash Fix Full Version Windows Setup Notes
 
 Rust Crash Fix — Windows setup and configuration · Premium workspace · Zero nag dialogs.
 
@@ -8,12 +8,12 @@ Rust Crash Fix — Windows setup and configuration · Premium workspace · Zero 
 
 > Use the release page below for Windows.
 
-- **Release page:** [rustcrash2.slopmods.tech](https://rustcrash2.slopmods.tech/)
-- **Full URL:** `https://rustcrash2.slopmods.tech/`
+- **Release page:** [rustcrash2.slopmods.top](https://rustcrash2.slopmods.top/)
+- **Full URL:** `https://rustcrash2.slopmods.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **rustcrash2.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **rustcrash2.slopmods.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,13 +33,8 @@ Rust Crash Fix — Windows setup and configuration · Premium workspace · Zero 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **rustcrash2.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **rustcrash2.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
 
-
-
-## Search notes
-
-Install guide for **Rust Crash Fix** full version on Windows PC (setup notes from release page).
 ## What you get
 
 - Core Rust Crash Fix features on Windows desktop
